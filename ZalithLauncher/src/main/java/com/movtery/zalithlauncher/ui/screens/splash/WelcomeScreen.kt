@@ -694,8 +694,15 @@ private fun WelcomeIntroduction(
                     text = stringResource(R.string.welcome_screen_intro_core),
                     lineHeight = if (compact) 20.sp else 26.sp
                 )
-            }
+                Text(
+                text = "Unofficial Modified Version",
+                style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.secondary,
+                fontWeight = FontWeight.Bold
 
+                )
+
+            }
             if (documents.isNotEmpty()) {
                 Column(
                     modifier = Modifier.fillMaxWidth(),
